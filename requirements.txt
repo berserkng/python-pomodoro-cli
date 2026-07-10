@@ -1,0 +1,2 @@
+# Windows 系统通知（可选）。macOS/Linux 无需额外依赖。
+win10toast
